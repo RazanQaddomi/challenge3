@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Challenge 12 - Send JSON via POST</title>
+</head>
+<body>
+  <h1>Challenge 12: Send JSON POST Request</h1>
+  <button onclick="sendData()">Send JSON</button>
+
+  <script>
+    function sendData() {
+      const xhr = new XMLHttpRequest();
+      xhr.open('POST', 'https://jsonplaceholder.typicode.com/posts');
+      xhr.setRequestHeader('Content-Type', 'application/json;charset=UTF-8');
+
+      const jsonData = {
+        title: "New User",
+        body: "This is a new user.",
+        userId: 1
+      };
+
+      xhr.onload = function () {
+        console.log('Response:', xhr.responseText);
+      };
+
+      xhr.send(JSON.stringify(jsonData));
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fetch Error Handling</title>
+</head>
+<body>
+  <h1>Challenge 20: Error Handling with Fetch</h1>
+  <script>
+    fetch("https://jsonplaceholder.typicode.com/posts/invalid")
+      .then(response => {
+        if (!response.ok) {
+          throw new Error(`HTTP error! Status: ${response.status}`);
+        }
+        return response.json();
+      })
+      .then(data => console.log(data))
+      .catch(error => console.error("Fetch error:", error.message));
+  </script>
+</body>
+</html>

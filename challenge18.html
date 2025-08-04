@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>XMLHttpRequest JSON</title>
+</head>
+<body>
+  <h1>Challenge 18: XMLHttpRequest to Get JSON</h1>
+  <script>
+    const xhr = new XMLHttpRequest();
+    xhr.open("GET", "https://jsonplaceholder.typicode.com/posts/1");
+    xhr.onload = function() {
+      if (xhr.status === 200) {
+        const data = JSON.parse(xhr.responseText);
+        console.log(data);
+      } else {
+        console.error("Failed to load data");
+      }
+    };
+    xhr.send();
+  </script>
+</body>
+</html>

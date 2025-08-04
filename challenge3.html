@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Display User JSON</title>
+</head>
+<body>
+  <h2>Display User Data</h2>
+  <script>
+    const userJSON = '{"name": "Razan", "age": 21, "email": "razan25@gamil.com"}';
+    const userObj = JSON.parse(userJSON);
+    console.log(`Name: ${userObj.name}`);
+    console.log(`Age: ${userObj.age}`);
+    console.log(`Email: ${userObj.email}`);
+  </script>
+</body>
+</html>

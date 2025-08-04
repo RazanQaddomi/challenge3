@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modify JSON</title>
+</head>
+<body>
+  <h2>Modify JSON Data</h2>
+  <script>
+    let productJSON = '{"name": "phone", "price": 1200}';
+    let product = JSON.parse(productJSON);
+    product.price = 999;
+    console.log("Updated Product:", product);
+  </script>
+</body>
+</html>

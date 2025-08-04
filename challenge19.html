@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Callback with XHR</title>
+</head>
+<body>
+  <h1>Challenge 19: Async Fetching with Callback</h1>
+  <script>
+    function fetchData(callback) {
+      const xhr = new XMLHttpRequest();
+      xhr.open("GET", "https://jsonplaceholder.typicode.com/users/2");
+      xhr.onload = function () {
+        if (xhr.status === 200) {
+          const data = JSON.parse(xhr.responseText);
+          callback(null, data);
+        } else {
+          callback("Error fetching data", null);
+        }
+      };
+      xhr.send();
+    }
+
+    fetchData(function (err, result) {
+      if (err) {
+        console.error(err);
+      } else {
+        console.log(result);
+      }
+    });
+  </script>
+</body>
+</html>

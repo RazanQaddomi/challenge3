@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Validate JSON</title>
+</head>
+<body>
+  <h2>JSON Validation</h2>
+  <script>
+    function isValidJSON(str) {
+      try {
+        JSON.parse(str);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    const test1 = '{"valid": true}';
+    const test2 = '{invalid: true}';
+
+    console.log("Test1 valid?", isValidJSON(test1));
+    console.log("Test2 valid?", isValidJSON(test2));
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Challenge 9 - JSON from Form</title>
+</head>
+<body>
+  <h1>Challenge 9: JSON from Form Data</h1>
+  <form id="myForm">
+    <input type="text" name="name" placeholder="Name" required><br>
+    <input type="email" name="email" placeholder="Email" required><br>
+    <textarea name="message" placeholder="Message" required></textarea><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    document.getElementById('myForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const form = e.target;
+      const jsonData = {
+        name: form.name.value,
+        email: form.email.value,
+        message: form.message.value
+      };
+      console.log(JSON.stringify(jsonData));
+    });
+  </script>
+</body>
+</html>

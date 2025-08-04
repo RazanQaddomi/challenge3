@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Convert Object to JSON</title>
+</head>
+<body>
+  <h1>Challenge 15: Convert Nested Object to JSON</h1>
+  <script>
+    const user = {
+      name: "Razan",
+      age: 22,
+      address: {
+        city: "Qalqilia",
+        country: "Palestine"
+      },
+      contact: {
+        email: "razan25@gamil.com",
+        phone: "0598483778"
+      }
+    };
+
+    const jsonString = JSON.stringify(user, null, 2);
+    console.log(jsonString);
+  </script>
+</body>
+</html>

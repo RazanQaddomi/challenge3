@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Challenge 13 - Promise Simulation</title>
+</head>
+<body>
+  <h1>Challenge 13: Simulate Async JSON with Promise</h1>
+
+  <script>
+    function fetchFakeData() {
+      return new Promise((resolve) => {
+        setTimeout(() => {
+          const data = { id: 1, name: "Sample Data" };
+          resolve(data);
+        }, 1500);
+      });
+    }
+
+    fetchFakeData().then(data => {
+      console.log("Resolved Data:", data);
+    });
+  </script>
+</body>
+</html>

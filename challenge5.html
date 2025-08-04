@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Array to JSON</title>
+</head>
+<body>
+  <h2>Convert Array to JSON</h2>
+  <script>
+    function arrayToJSON(arr) {
+      return JSON.stringify(arr);
+    }
+
+    const books = [
+      { title: "Atomic Habits", author: "James Clear", pages: 320 },
+      { title: "Deep Work", author: "Cal Newport", pages: 304 }
+    ];
+
+    const json = arrayToJSON(books);
+    console.log("Books JSON:", json);
+  </script>
+</body>
+</html>

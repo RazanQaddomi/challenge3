@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Challenge 8 - XMLHttpRequest JSON</title>
+</head>
+<body>
+  <h1>Challenge 8: Fetch JSON using XMLHttpRequest</h1>
+  <pre id="output"></pre>
+
+  <script>
+    function fetchData() {
+      const xhr = new XMLHttpRequest();
+      xhr.open('GET', 'https://jsonplaceholder.typicode.com/posts/1');
+      xhr.onload = function () {
+        if (xhr.status === 200) {
+          const data = JSON.parse(xhr.responseText);
+          console.log(data);
+          document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+        } else {
+          console.error('Request failed');
+        }
+      };
+      xhr.send();
+    }
+
+    fetchData();
+  </script>
+</body>
+</html>
